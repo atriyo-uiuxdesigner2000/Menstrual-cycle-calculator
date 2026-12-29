@@ -1,0 +1,6 @@
+{
+  "name": "CycleClarity — Period & Ovulation Calculator",
+  "description": "100% private, browser-based period, ovulation, fertile window, safe days, irregular cycle, and pregnancy due date calculator with multi-month calendar and .ics export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
